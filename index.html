@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Wishes from my heart ❤️</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+<div class="gradientBackground"></div>
+
+<div class="floatingHearts">
+
+    <span>❤️</span>
+    <span>❤️</span>
+    <span>❤️</span>
+    <span>❤️</span>
+    <span>❤️</span>
+    <span>❤️</span>
+    <span>❤️</span>
+    <span>❤️</span>
+
+</div>
+
+<div class="stars">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+<div class="balloons">
+
+    <div class="balloon red"></div>
+    <div class="balloon blue"></div>
+    <div class="balloon yellow"></div>
+    <div class="balloon green"></div>
+    <div class="balloon pink"></div>
+    <div class="balloon purple"></div>
+    <div class="balloon orange"></div>
+    <div class="balloon cyan"></div>
+
+</div>
+
+<canvas id="confettiCanvas"></canvas>
+
+<div id="loadingScreen">
+
+    <div class="loader">
+
+        <h1>🎉</h1>
+
+        <h2>Wishes from my heart ❤️</h2>
+
+        <p>
+
+            A special birthday surprise is waiting for you...
+
+        </p>
+
+        <button id="startBtn">
+
+            Open Surprise ❤️
+
+        </button>
+
+    </div>
+
+</div>
+
+<div id="mainWrapper"
+     class="hidden">
+
+    <div class="glassCard">
+
+        <h1 class="title">
+
+            🎂 Happy Birthday 🎂
+
+        </h1>
+
+        <h2 id="personName">
+
+            Harshitha ❤️
+
+        </h2>
+
+        <p class="subtitle">
+
+            Today is all about celebrating you.
+            I hope this little surprise brings a smile to your face
+            and reminds you how truly special you are.
+
+        </p>
+
+        <div class="cakeContainer">
+
+            <div class="cake">
+
+                <div class="icing"></div>
+
+                <div class="candle">
+
+                    <div class="flame"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <button id="blowCandle">
+
+            🕯️ Blow the Candle
+
+        </button>
+
+        <div id="wishMessage"
+             class="hidden">
+
+            <h2>
+
+                ✨ Wish Sent Successfully ✨
+
+            </h2>
+
+            <p>
+
+                May every dream you wish for today
+                become a beautiful reality and ace your upcoming 
+                CA final examinations.
+                Happy Birthday Harshitha! ❤️
+
+            </p>
+
+        </div>
+                <div class="memorySection">
+
+            <h2 class="sectionTitle">
+
+                📸 Our Beautiful Memory
+
+            </h2>
+
+            <div class="memoryGallery">
+
+    <img src="assets/images/photo1.jpg"
+         alt="Memory 1"
+         class="memoryImage gallery-image active">
+
+    <img src="assets/images/photo3.jpg"
+         alt="Memory 2"
+         class="memoryImage gallery-image">
+
+    <img src="assets/images/photo4.jpg"
+         alt="Memory 3"
+         class="memoryImage gallery-image">
+
+    <img src="assets/images/photo5.jpg"
+         alt="Memory 4"
+         class="memoryImage gallery-image">
+
+    <img src="assets/images/photo8.jpg"
+         alt="Memory 5"
+         class="memoryImage gallery-image">
+
+</div>
+
+            <p class="sectionSubtitle">
+
+                Every picture tells a beautiful story.
+                Thank you for filling my life with unforgettable memories.
+                Every smile, every laugh and every moment spent together
+                is something I will always cherish. ❤️
+
+            </p>
+
+        </div>
+
+        <div class="letterSection">
+
+            <h2 class="sectionTitle">
+
+                💌 A Letter For You
+
+            </h2>
+
+            <div class="letterCard">
+
+                <p id="typingText"></p>
+
+            </div>
+
+        </div>
+
+        <div class="timelineSection">
+
+            <h2 class="sectionTitle">
+
+                🌸 Beautiful Moments
+
+            </h2>
+
+            <div class="timeline">
+
+                <div class="timelineItem">
+
+                    <div class="timelineDot"></div>
+
+                    <div class="timelineContent">
+
+                        <h3>✨ The Beginning</h3>
+
+                        <p>
+
+                            Every beautiful story begins with one unforgettable
+                            moment. Meeting you became one of the happiest
+                            moments in my life.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="timelineItem">
+
+                    <div class="timelineDot"></div>
+
+                    <div class="timelineContent">
+
+                        <h3>📸 Wonderful Memories</h3>
+
+                        <p>
+
+                            Every picture reminds me of a beautiful memory,
+                            every laugh reminds me how lucky I am to know
+                            someone as wonderful as you.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="timelineItem">
+
+                    <div class="timelineDot"></div>
+
+                    <div class="timelineContent">
+
+                        <h3>🎂 Today</h3>
+
+                        <p>
+
+                            Today is your special day.
+                            I hope every wish you make comes true,
+                            every dream becomes reality,
+                            and every new day brings even more happiness.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+                <div style="text-align:center; margin:60px 0;">
+
+            <button id="surpriseBtn">
+
+                🎁 One Last Surprise
+
+            </button>
+
+        </div>
+
+        <div id="finalSurprise"
+             class="surpriseCard hidden">
+
+            <h1>
+
+                🎉 Surprise! 🎉
+
+            </h1>
+
+            <h2>
+
+                You Truly Deserve The Best
+
+            </h2>
+
+            <p>
+
+                Today is all about celebrating the amazing person you are.
+
+                I hope your heart is filled with happiness,
+                your life is filled with success,
+                and your smile never fades.
+
+                Thank you for being such a wonderful person.
+
+                Happy Birthday once again! ❤️
+
+            </p>
+
+            <button id="openGift">
+
+                🎁 Open Your Gift
+
+            </button>
+
+        </div>
+
+        <div id="giftReveal"
+             class="giftCard hidden">
+
+            <h1>
+
+                🎁
+
+            </h1>
+
+            <h2>
+
+                A Little Gift From My Heart
+
+            </h2>
+
+            <p>
+
+                This website may just be made of HTML, CSS and JavaScript,
+
+                but every word, every animation and every little surprise
+                was created with lots of love and warm wishes.
+
+                I hope this birthday becomes one of your happiest memories.
+
+                Keep smiling.
+
+                Keep shining.
+
+                Keep being the amazing person that you are.
+
+                ❤️ Happy Birthday Harshitha ❤️
+
+            </p>
+
+        </div>
+
+        <audio id="birthdayMusic" loop>
+
+            <source
+                src="assets/music/happybirthday.mp3"
+                type="audio/mpeg">
+
+        </audio>
+            </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
